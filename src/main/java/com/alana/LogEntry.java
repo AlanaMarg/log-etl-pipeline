@@ -1,15 +1,17 @@
 package com.alana;
 
+import java.time.LocalDateTime;
+
 public class LogEntry {
     private String ip;
-    private String timestamp;
+    private LocalDateTime time;
     private String method;
     private String endpoint;
     private int statusCode;
 
-    public LogEntry(String ip, String timestamp, String method, String endpoint, int statusCode) {
+    public LogEntry(String ip, LocalDateTime time, String method, String endpoint, int statusCode) {
         this.ip = ip;
-        this.timestamp = timestamp;
+        this.time = time;
         this.method = method;
         this.endpoint = endpoint;
         this.statusCode = statusCode;
@@ -19,8 +21,8 @@ public class LogEntry {
         return ip;
     }
 
-    public String getTimestamp() {
-        return timestamp;
+    public LocalDateTime getTime() {
+        return time;
     }
 
     public String getMethod() {

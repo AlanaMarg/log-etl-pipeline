@@ -108,6 +108,5 @@ antes de cada commit.
 ## Próximos passos
 
 - Dividir a lógica do `Main` em métodos menores (leitura, métricas, gravação), para deixá-lo mais legível
-- Converter o timestamp para `LocalDateTime`
 - Guardar o tamanho da resposta (bytes)
 - Evitar dados duplicados ao rodar o programa mais de uma vez

@@ -8,7 +8,8 @@ import java.sql.Timestamp;
 public class LogRepository {
     public void inserir (Connection conn, LogEntry entry) throws SQLException {
         String sql = "INSERT INTO tb_log_entries (ip, data_hora, metodo, endpoint, status_code) "
-                + "VALUES (?, ?, ?, ?, ?)";
+                + "VALUES (?, ?, ?, ?, ?) "
+                + "ON CONFLICT DO NOTHING;";
 
         try (PreparedStatement ps = conn.prepareStatement(sql)) {
             ps.setString(1, entry.getIp());

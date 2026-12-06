@@ -20,7 +20,7 @@ access.log  ->  Extract  ->  Transform  ->  Load
 
 ## Tecnologias
 
-- Java 17+
+- Java 27
 - Maven
 - Regex (`java.util.regex`)
 - Collections (`List`, `Map`)
@@ -45,7 +45,7 @@ log-analyzer
 
 ## Como rodar
 
-**Pré-requisitos:** Java 17+, Maven e PostgreSQL instalados.
+**Pré-requisitos:** Java 27, Maven e PostgreSQL instalados.
 
 1. Clone o repositório:
    ```
@@ -107,6 +107,4 @@ antes de cada commit.
 
 ## Próximos passos
 
-- Dividir a lógica do `Main` em métodos menores (leitura, métricas, gravação), para deixá-lo mais legível
 - Guardar o tamanho da resposta (bytes)
-- Evitar dados duplicados ao rodar o programa mais de uma vez

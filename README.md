@@ -104,7 +104,3 @@ SQL.
 os dados de acesso no `config.properties` e usei o `.gitignore` para que esse
 arquivo não seja enviado no push. Também aprendi a conferir a lista de arquivos
 antes de cada commit.
-
-## Próximos passos
-
-- Guardar o tamanho da resposta (bytes)
